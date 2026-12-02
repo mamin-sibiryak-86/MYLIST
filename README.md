@@ -1,4 +1,7 @@
 <div align="center">
+
+<img src="app/src/main/ic_launcher-playstore.png" alt="MYLIST Logo" width="110" />
+
 # MYLIST
 
 **Персональное Android-приложение для ведения списков, форматированных заметок, трекинга кино и аппаратно защищённого хранения паролей**
@@ -33,7 +36,7 @@
 ### 🎬 Кинематограф (`CINEMA`)
 * **Цветовые статусы просмотра** — фирменный цветовой индикатор на карточке:
   ![Не просмотрено](https://img.shields.io/badge/Не_просмотрено-EF6B56?style=flat-square&labelColor=EF6B56)
-  ![В процессе](https://img.shields.io/badge/В_процессе-F7F086?style=flat-square&labelColor=F7F086)
+  ![Особый статус](https://img.shields.io/badge/Особый_статус-F7F086?style=flat-square&labelColor=F7F086)
   ![Просмотрено](https://img.shields.io/badge/Просмотрено-45B08C?style=flat-square&labelColor=45B08C)
 * **10-звёздочный рейтинг** — быстрое выставление и сброс оценки прямо в карточке фильма.
 * **Поиск и фильтрация** — мгновенный поиск по названию, фильтр по категориям (с возможностью добавлять свои) и фильтр по цвету статуса.
@@ -61,6 +64,51 @@
 | **🖐️ Кастомный Drag-and-Drop** | Свободное перетаскивание плиток и ячеек с автопрокруткой у границ экрана и тактильным виброоткликом (`Vibrator`). |
 | **💾 Надёжное хранилище** | Локальный JSON с атомарной записью (`.tmp` + автоматическая резервная копия `.bak`) для защиты от сбоев. |
 | **📦 Экспорт и Импорт** | Полный перенос всех списков, заметок, категорий и настроек в один `.json`-файл и восстановление на другом устройстве. |
+
+---
+
+## Скриншоты
+
+<table width="100%">
+  <tr>
+    <td width="25%" align="center">
+      <img width="574" height="1280" alt="image" src="https://github.com/user-attachments/assets/6437e36a-4a00-4a25-a335-bd50a56bdecb" />
+      <br />
+    </td>
+    <td width="25%" align="center">
+      <img width="574" height="1280" alt="image" src="https://github.com/user-attachments/assets/02cc3da4-0e31-421b-901d-245ca8d606c3" />
+      <br />
+    </td>
+    <td width="25%" align="center">
+      <img width="574" height="1280" alt="image" src="https://github.com/user-attachments/assets/04bb8be8-d829-4da5-813d-11bea604cd4b" />
+      <br />
+    </td>
+    <td width="25%" align="center">
+      <img width="574" height="1280" alt="image" src="https://github.com/user-attachments/assets/cc34db8a-db4a-4910-ad2f-f91fec77d1fb" />
+      <br />
+    </td>
+  </tr>
+  
+  <tr>
+    <td width="25%" align="center">
+      <img width="574" height="1280" alt="image" src="https://github.com/user-attachments/assets/ac26727e-1d99-4e24-a049-40eb6ffbb772" />
+      <br />
+    </td>
+    <td width="25%" align="center">
+      <img width="574" height="1280" alt="image" src="https://github.com/user-attachments/assets/9fa940ae-792d-4533-b17f-3cf1ad6293d2" />
+      <br />
+    </td>
+    <td width="25%" align="center">
+      <img width="574" height="1280" alt="image" src="https://github.com/user-attachments/assets/1fb11081-4f8d-4999-b689-c73927512722" />
+      <br />
+    </td>
+    <td width="25%" align="center">
+      <img width="574" height="1280" alt="image" src="https://github.com/user-attachments/assets/76a480a9-906d-43a7-81c4-650a65fd5f66" />
+      <br />
+    </td>
+  </tr>
+  
+</table>
 
 ---
 
@@ -92,63 +140,3 @@ app/src/main/java/com/example/mylist/
 
 ---
 
-## Скриншоты
-
-<!-- 
-Как вставить скриншоты:
-1. Загрузи картинки в папку screenshots/ в репозитории (или просто перетащи их в редактор GitHub и скопируй полученные ссылки).
-2. Вставь пути/ссылки в атрибуты src="..." ниже.
-3. Все картинки в одном <tr> автоматически выстроятся в один ряд на всю ширину экрана.
-   • Для 4 скриншотов в ряд оставь width="25%"
-   • Для 3 скриншотов в ряд поменяй на width="33%"
-   • Для 5 скриншотов в ряд поменяй на width="20%"
--->
-
-<table width="100%">
-  <tr>
-    <td width="25%" align="center">
-      <img src="screenshots/01_home.png" alt="Главный экран" width="100%" />
-      <br />
-      <sub><b>Главный экран</b></sub>
-    </td>
-    <td width="25%" align="center">
-      <img src="screenshots/02_cinema.png" alt="Кинематограф" width="100%" />
-      <br />
-      <sub><b>Кинематограф</b></sub>
-    </td>
-    <td width="25%" align="center">
-      <img src="screenshots/03_checklist.png" alt="Список" width="100%" />
-      <br />
-      <sub><b>Список</b></sub>
-    </td>
-    <td width="25%" align="center">
-      <img src="screenshots/04_notes.png" alt="Заметка" width="100%" />
-      <br />
-      <sub><b>Заметка</b></sub>
-    </td>
-  </tr>
-  <!-- Если скриншотов больше 4 — просто раскомментируй второй ряд ниже:
-  <tr>
-    <td width="25%" align="center">
-      <img src="screenshots/05_passwords.png" alt="Пароли" width="100%" />
-      <br />
-      <sub><b>Пароли</b></sub>
-    </td>
-    <td width="25%" align="center">
-      <img src="screenshots/06_settings.png" alt="Настройки" width="100%" />
-      <br />
-      <sub><b>Настройки</b></sub>
-    </td>
-    <td width="25%" align="center">
-      <img src="screenshots/07_themes.png" alt="Оформление" width="100%" />
-      <br />
-      <sub><b>Темы и фоны</b></sub>
-    </td>
-    <td width="25%" align="center">
-      <img src="screenshots/08_pin.png" alt="PIN-код" width="100%" />
-      <br />
-      <sub><b>Защита PIN-кодом</b></sub>
-    </td>
-  </tr>
-  -->
-</table>
